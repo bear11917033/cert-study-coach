@@ -27,7 +27,7 @@
 
 **過關之後還能繼續刷**：隨時可以「再刷一輪」（換新題目）、「只加強弱點」或「重考錯題觀念」。
 
-## 安裝
+## 安
 
 ### Claude（網頁版／桌面版／手機版）
 1. 到本頁右上角 **Code → Download ZIP** 下載，解壓縮。
@@ -39,7 +39,7 @@
 
 ### Claude Code
 ```bash
-git clone https://github.com/<你的帳號>/cert-study-coach.git
+git clone https://github.com/bear11917033/cert-study-coach.git
 cp -r cert-study-coach/cert-study-coach ~/.claude/skills/
 ```
 
